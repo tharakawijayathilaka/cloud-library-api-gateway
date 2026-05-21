@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: api-gateway
+  config:
+    import: 'configserver:'
+  cloud:
+    config:
+      fail-fast: true
+      uri: ${CONFIG_SERVER_URL:http://localhost:9000}
